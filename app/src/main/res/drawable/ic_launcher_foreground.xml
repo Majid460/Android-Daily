@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="20dp" android:bottom="20dp" android:left="20dp" android:right="20dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="22dp" />
+            <solid android:color="#FFF7EF" />
+        </shape>
+    </item>
+    <item android:top="34dp" android:left="34dp" android:right="34dp" android:bottom="58dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="10dp" />
+            <solid android:color="#145374" />
+        </shape>
+    </item>
+    <item android:top="52dp" android:left="34dp" android:right="52dp" android:bottom="42dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+            <solid android:color="#8496A7" />
+        </shape>
+    </item>
+    <item android:top="68dp" android:left="34dp" android:right="64dp" android:bottom="26dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+            <solid android:color="#A9B6C3" />
+        </shape>
+    </item>
+    <item android:top="28dp" android:left="70dp" android:right="26dp" android:bottom="70dp">
+        <shape android:shape="oval">
+            <solid android:color="#B86F52" />
+        </shape>
+    </item>
+    <item android:top="38dp" android:left="82dp" android:right="38dp" android:bottom="82dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="#FFF7EF" />
+            <size android:width="4dp" android:height="20dp" />
+        </shape>
+    </item>
+    <item android:top="46dp" android:left="74dp" android:right="30dp" android:bottom="90dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="#FFF7EF" />
+            <size android:width="20dp" android:height="4dp" />
+        </shape>
+    </item>
+</layer-list>
