@@ -1,22 +1,6 @@
 # Android Daily
 
-![App Icon](app/src/main/res/mipmap-xxxhdpi/ic_launcher.png)
-
 Android Daily is a polished Android showcase application that transforms a practice codebase into a portfolio-ready news-style experience. The app demonstrates modern Kotlin and Jetpack Compose development with a feature-based structure, Nav3 typed navigation, gradient-driven UI, article detail flows, favorites, profile, and in-app concept demos.
-
-## Suggested Project Name
-
-Recommended name: **Android Daily**
-
-Why this name fits:
-- it matches the editorial/news-inspired UI
-- it sounds like a real app instead of a tutorial project
-- it still leaves room for the app to act as a broader Android showcase
-
-Alternative names:
-- Compose Chronicle
-- Daily Brief
-- Modern News Lab
 
 ## Preview
 
